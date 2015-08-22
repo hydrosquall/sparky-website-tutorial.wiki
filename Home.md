@@ -1,3 +1,4 @@
 Welcome to the sparky-website-tutorial wiki!
 
-This page will contain links to various implementations of the tutorial.
+Bonus Links
+[Contrast: Why it Matters + Examples](http://www.contrastrebellion.com/)
